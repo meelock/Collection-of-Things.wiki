@@ -1,0 +1,1 @@
+a dimension where you can have satellites built/build your own satellites/have turtles or robots do that. allowing you to send energy, information, etc almost any where!
