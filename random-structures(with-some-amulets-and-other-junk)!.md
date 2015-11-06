@@ -1,0 +1,1 @@
+idk probably amulets that allow you to teleport to other dimensions/structures, and/or point to other structures.
