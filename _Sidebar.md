@@ -2,3 +2,4 @@
 -    [truly modular armor](https://github.com/meelock/Collection-of-Things/wiki/truly-modular-armor)
 -    [functional blocks](https://github.com/meelock/Collection-of-Things/wiki/functional-blocks)
 -    [satellite dimension!](https://github.com/meelock/Collection-of-Things/wiki/satellite-dimension!)
+-    [amulets and stuff!](https://github.com/meelock/Collection-of-Things/wiki/random-structures(with-some-amulets-and-other-junk)!)
