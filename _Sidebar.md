@@ -1,0 +1,2 @@
+-    [truly modular armor](https://github.com/meelock/Collection-of-Things/wiki/truly-modular-armor)
+-    nothing yet
